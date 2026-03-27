@@ -10,17 +10,6 @@
 # Dependencies
 /node_modules
 
-# IDE/Editor specific files
-.idea/
-.vscode/
-*.suo
-*.user
-*.config.user
-*.component.js.map
-*.component.js
-*.css.map
-*.js.map
-*.js
 # except build/, which is used as an MSBuild target (for .NET integration)
 !build/
 # Visual Studio files
@@ -44,7 +33,3 @@
 /coverage
 /.nyc_output
 /karma.conf.js # Configuration file might be ignored if not standard/shared
-
-# Environment variables
-.env
-.env.*
