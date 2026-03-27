@@ -1,0 +1,50 @@
+# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# Compiled output
+/dist
+/build
+/tmp
+/out-tsc
+/.angular/cache # Angular cache folder
+
+# Dependencies
+/node_modules
+
+# IDE/Editor specific files
+.idea/
+.vscode/
+*.suo
+*.user
+*.config.user
+*.component.js.map
+*.component.js
+*.css.map
+*.js.map
+*.js
+# except build/, which is used as an MSBuild target (for .NET integration)
+!build/
+# Visual Studio files
+[Dd]ebug/
+[Rr]elease/
+*.cs.orig
+*.csproj.orig
+*.sln.orig
+# Mac system files
+.DS_Store
+# OS-specific files
+.project
+.classpath
+.settings/
+.cache/
+.eslintcache
+*.log
+*.swp
+
+# Testing
+/coverage
+/.nyc_output
+/karma.conf.js # Configuration file might be ignored if not standard/shared
+
+# Environment variables
+.env
+.env.*
